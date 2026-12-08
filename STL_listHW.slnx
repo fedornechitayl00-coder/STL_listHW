@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="STL_listHW/STL_listHW.vcxproj" Id="8dec8f13-ba9e-41ba-be38-a5ff4e7e70ea" />
+</Solution>
